@@ -49,3 +49,17 @@ Existing MySQL schema and REST backend are unchanged. Copy your existing local d
 
 ## Rubric edition
 Open PeopleDeskRubric (pom.xml). Bootstrap grid and modals, structured JSON errors and URLSearchParams are included. Keep the default password placeholder in the tracked configuration; set `$env:DB_PASSWORD` locally before starting Maven. See docs for viva, GitHub and live tests. Existing database is reused.
+
+## Live Demo
+
+[Employee Management System - Live Website](https://employee-management-system-production-e43a08ed.up.railway.app)
+
+### Deployment Details
+- Hosting: Railway
+- Backend: Spring Boot
+- Database: Cloud MySQL
+- Java Version: 21
+- Status: Successfully deployed and tested
+
+All CRUD operations, reports, and validation features are working successfully.
+
