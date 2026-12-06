@@ -13,3 +13,25 @@ function simulate(){const pct=Number($('raise').value),sum=all.reduce((n,e)=>n+N
 $('raise').oninput=simulate;$('quickAdd').onclick=()=>edit();$('quickReport').onclick=()=>navigate('reports');$('refresh').onclick=async()=>{reportRows=null;$('reportInfo').textContent='Report cleared. Run again for fresh results.';await load();};$('clearFilters').onclick=()=>{for(const id of ['search','genderFilter','salaryFilter','yearsFilter'])$(id).value='';$('sort').value='id';page=1;render();};
 $('printReport').onclick=()=>{const w=window.open('','_blank');if(!w){toast('Allow popups to print the report.',true);return;}const d=w.document;d.title='PeopleDesk Pro — Employee report';const heading=d.createElement('h1');heading.textContent='PeopleDesk Pro | Employee report';d.body.append(heading);const note=d.createElement('p');note.textContent=new Date().toLocaleString()+' · '+filtered().length+' matching records';d.body.append(note);const table=d.createElement('table');table.style.cssText='border-collapse:collapse;width:100%;font:14px Arial';for(const row of [['ID','Name','Joining date','Gender','Basic salary','Tenure'],...filtered().map(e=>[e.empNo,e.empName,e.doj,e.gender,money(e.bsalary),years(e)])]){const tr=table.insertRow();for(const v of row){const td=tr.insertCell();td.textContent=v;td.style.cssText='border:1px solid #aaa;padding:8px';}}d.body.append(table);w.focus();w.print();};
 try{$('palette').value=localStorage.getItem('proPalette')||'violet';}catch{}function palette(){document.body.dataset.palette=$('palette').value;try{localStorage.setItem('proPalette',$('palette').value);}catch{}}$('palette').onchange=palette;palette();load();
+
+// Accessible modal focus management
+document.querySelectorAll('.modal').forEach(modal => {
+    let previousFocus;
+
+    modal.addEventListener('show.bs.modal', () => {
+        previousFocus = document.activeElement;
+    });
+
+    modal.addEventListener('hide.bs.modal', () => {
+        if (modal.contains(document.activeElement)) {
+            document.activeElement.blur();
+        }
+    });
+
+    modal.addEventListener('hidden.bs.modal', () => {
+        if (previousFocus && previousFocus.isConnected) {
+            previousFocus.focus();
+        }
+    });
+});
+
