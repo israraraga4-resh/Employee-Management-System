@@ -9,15 +9,3 @@ OUTPUT 6 : https://github.com/user-attachments/assets/9cd4a417-55e4-48d6-a662-9a
 ## Live Cloud Deployment
 
 [Employee Management System - Live Website](https://employee-management-system-2005.up.railway.app)
-
-## Lecturer Feedback - Implemented Updates
-
-- Replaced gender dropdown with Male, Female and Other radio buttons.
-- Implemented instant employee name validation using JavaScript addEventListener().
-- Allowed uppercase letters, lowercase letters and spaces.
-- Blocked numbers and special characters during typing.
-- Added validation for pasted text.
-- Added backend validation using @Pattern.
-- Successfully tested the updated application locally.
-
-
