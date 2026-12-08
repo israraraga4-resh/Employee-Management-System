@@ -2,13 +2,11 @@
 
 **Project Name:** PeopleDesk – Employee Management System
 
-**Maximum Marks: 5**
-
 ## 1. GitHub Repository Submission
 
 The PeopleDesk Employee Management System is developed using Java, Spring Boot, MySQL, HTML, CSS, JavaScript and Bootstrap. The project contains complete application source files, database scripts, configuration files and supporting documentation for GitHub submission.
 
-**GitHub Repository Link:** [Insert repository link]
+**GitHub Repository Link:** [https://github.com/israraraga4-resh/Employee-Management-System]
 
 ## 2. Clean GitHub Repository Structure
 
@@ -140,7 +138,6 @@ Application execution screenshots, database records and report outputs should be
 
 **Target Assessment Level:** Excellent
 
-**Maximum Marks: 5/5, subject to verification of the GitHub repository and execution evidence.**
 
 ## 8. Conclusion
 
@@ -148,17 +145,33 @@ The PeopleDesk Employee Management System contains a structured source code orga
 
 ## 9. Execution and Output Screenshots
 
+## Output 1 
 
+<img width="1910" height="962" alt="dashboard" src="https://github.com/user-attachments/assets/ba400ecd-551b-4364-860a-8c00502209a2" />
 
-
-
-
-
+## Output 2
 
 <img width="1917" height="967" alt="add employee" src="https://github.com/user-attachments/assets/6081db3f-f9e4-4ecd-8095-5331df418d3b" />
-<img width="1910" height="962" alt="dashboard" src="https://github.com/user-attachments/assets/ba400ecd-551b-4364-860a-8c00502209a2" />
+
+## Output 3
+
 <img width="1917" height="962" alt="employee directory" src="https://github.com/user-attachments/assets/d83a45ea-12c3-497f-8897-b2dd8d54dbfc" />
+
+## Output 4
+
 <img width="1917" height="972" alt="report interface" src="https://github.com/user-attachments/assets/3b05d87c-2961-4c82-be94-a1a47b2a950f" />
+
+## Output 5
+
+<img width="1815" height="942" alt="edit employee" src="https://github.com/user-attachments/assets/c671fb81-af09-4d02-8d3f-c84d0cef9670" />
+
+## Output 6
+
+<img width="1797" height="941" alt="view employee" src="https://github.com/user-attachments/assets/c587a349-fc8e-4b8f-b2e5-563a513dfedb" />
+
+## Output 7
+
+<img width="1830" height="932" alt="Delete employee" src="https://github.com/user-attachments/assets/25ae7579-d275-4cc3-af93-f57d799cb878" />
 
 
 ## Live Cloud Deployment
